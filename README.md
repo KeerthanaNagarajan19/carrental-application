@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Car
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 19.2.1.
@@ -57,3 +58,7 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+=======
+# carrental-application
+A Car Rental Application using AngularJS that integrates APIs to car details such as availability, price, and specifications. Users can easily select a car and click the “Book Now” button to confirm their choice. On booking, a popup message appears displaying the selected car name, indicating that the car has been successfully booked.
+>>>>>>> 4ae0fc2812d5d83edd0f75e37c6fb18799e954af
